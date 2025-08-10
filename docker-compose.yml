@@ -1,0 +1,91 @@
+name: hidisplay
+services:
+  httpd:
+    image: httpd:2.4.62
+    restart: always
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.hidisplay.entrypoints=websecure"
+      - "traefik.http.routers.hidisplay.rule=Host(`${DOMAIN}`) || Host(`www.${DOMAIN}`)"
+      - "traefik.http.routers.hidisplay.middlewares=allow-only-studiojt@docker"
+      - "traefik.http.services.hidisplay.loadbalancer.server.port=80"
+      - "traefik.http.services.hidisplay.loadbalancer.server.scheme=h2c"
+      # - "traefik.http.middlewares.hidisplay.redirectregex.regex=^https?://www.${DOMAIN}/(.*)"
+      # - "traefik.http.middlewares.hidisplay.redirectregex.replacement=https://${DOMAIN}/&&{1}"
+      # - "traefik.http.middlewares.hidisplay.redirectregex.permanent=true"
+      - "traefik.docker.network=web"
+      - "logging=promtail"
+      - "logging_type=httpd"
+      - "logging_jobname=containerlogs"
+      - "logging_appname=hidisplay"
+      - "logging_env=${APP_ENV}"
+      - "logging_site=${DOMAIN:?error}"
+    environment:
+      - TZ=Asia/Seoul
+    volumes:
+      - /etc/localtime:/etc/localtime:ro
+      - ./src:/var/www/html
+      - ./docker/httpd/conf/httpd.conf:/usr/local/apache2/conf/httpd.conf
+      - ./docker/httpd/conf/extra/:/usr/local/apache2/conf/extra/
+    networks:
+      - web
+
+  php-fpm:
+    image: studiojt/php-hidipl:7.4.33-fpm
+    restart: always
+    labels:
+      - "logging=promtail"
+      - "logging_type=php"
+      - "logging_jobname=containerlogs"
+      - "logging_appname=hidisplay"
+      - "logging_env=${APP_ENV}"
+      - "logging_site=${DOMAIN:?error}"
+    environment:
+      - TZ=Asia/Seoul
+    expose:
+      - 9000
+    volumes:
+      - /etc/localtime:/etc/localtime:ro
+      - ./src:/var/www/html
+      - ./docker/php/php.ini:/usr/local/etc/php/php.ini
+      - ./docker/php/php-fpm/www.conf:/usr/local/etc/php-fpm.d/www.conf
+    user: ${UID:-1000}:${GID:-1000}
+    depends_on:
+      - mariadb
+    networks:
+      - web
+      - backend
+
+  mariadb:
+    container_name: mariadb
+    image: mariadb:11.4.4
+    restart: unless-stopped
+    labels:
+      - "logging_type=mariadb"
+      - "logging=promtail"
+      - "logging_jobname=containerlogs"
+      - "logging_appname=hidisplay"
+      - "logging_env=${APP_ENV}"
+      - "logging_site=${DOMAIN:?error}"
+    # 리소스 리밋 필요하면 주석 풀고 값을 적절하게 조절한다.
+    # deploy:
+    #   resources:
+    #     limits:
+    #       cpus: "0.75"
+    ports:
+      - "3306:3306"
+    volumes:
+      - ./data/mariadb:/var/lib/mysql
+      - ./docker/mariadb/my.cnf:/etc/mysql/my.cnf
+    environment:
+      - MYSQL_ROOT_PASSWORD=${MYSQL_ROOT_PASSWORD:?error}
+      - MYSQL_DATABASE=${MYSQL_DATABASE:?error}
+      - MYSQL_USER=${MYSQL_USER:?error}
+      - MYSQL_PASSWORD=${MYSQL_PASSWORD:?error}
+    networks:
+      - backend
+
+networks:
+  web:
+    external: true
+  backend:

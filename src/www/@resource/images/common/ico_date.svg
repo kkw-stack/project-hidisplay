@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="Icons_Calendar" width="24" height="24" viewBox="0 0 24 24">
+    <defs>
+        <style>
+            .cls-2{fill:none;stroke:#000;stroke-linecap:round;stroke-linejoin:bevel;stroke-width:1.5px}
+        </style>
+    </defs>
+    <path id="사각형_121" fill="none" d="M0 0H24V24H0z"/>
+    <g id="ic-actions-calendar" transform="translate(0 0.02)">
+        <path id="선_11" d="M19.91 0L0 0" class="cls-2" transform="translate(2 9.02)"/>
+        <path id="선_12" d="M0 2.04L0 0" class="cls-2" transform="translate(6.06 2.96)"/>
+        <path id="선_13" d="M0 2.04L0 0" class="cls-2" transform="translate(18.19 2.96)"/>
+        <rect id="사각형_2" width="20" height="16" class="cls-2" rx="2" transform="translate(2 5)"/>
+    </g>
+</svg>

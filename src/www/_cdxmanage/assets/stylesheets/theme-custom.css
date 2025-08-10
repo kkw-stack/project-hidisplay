@@ -1,0 +1,19 @@
+/* Add here all your CSS customizations */
+
+.red {
+  color: red;
+}
+.black {
+  color: black;
+}
+.blue {
+  color: blue;
+}
+.green {
+  color: green;
+}
+html.is-mobile section.body {display: none}
+#popup-img{ position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 80%;}
+#popup-img img {width: 100%;}
+html #popup-img {display: none;}
+html.is-mobile #popup-img {display: block}

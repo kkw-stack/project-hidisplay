@@ -1,0 +1,7 @@
+<svg data-name="Icons / Chevron Down" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+    <path data-name="사각형 157" style="fill:none" d="M0 0h16v16H0z"/>
+    <g transform="translate(2.413 2.367)">
+        <circle data-name="타원 12" cx="4.667" cy="4.667" style="stroke:#000;stroke-linecap:round;stroke-linejoin:bevel;stroke-width:1.5px;fill:none" r="4.667"/>
+        <path data-name="선 50" transform="translate(7.92 8.013)" style="stroke:#000;stroke-linecap:round;stroke-linejoin:bevel;stroke-width:1.5px;fill:none" d="m0 0 3.253 3.253"/>
+    </g>
+</svg>

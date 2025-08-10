@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+    <path fill="none" d="M0 0H48V48H0z"/>
+    <g>
+        <path fill="none" stroke="#999" stroke-miterlimit="10" d="M28.424 224.989l13.164 7.656a.357.357 0 0 0 .543-.282v-35.147a.541.541 0 0 0-.559-.521H14.686a.54.54 0 0 0-.557.521v35.146a.357.357 0 0 0 .543.282l13.164-7.656a.587.587 0 0 1 .588.001z" transform="translate(10 26.122) translate(-14.129 -216.695)"/>
+    </g>
+</svg>

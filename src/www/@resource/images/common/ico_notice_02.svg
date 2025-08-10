@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+    <g fill="none" stroke="#999" stroke-width="2px">
+        <circle cx="32" cy="32" r="32" stroke="none"/>
+        <circle cx="32" cy="32" r="31"/>
+    </g>
+    <text fill="#999" font-family="SpoqaHanSansNeo-Bold, Spoqa Han Sans Neo" font-size="34px" font-weight="700" letter-spacing="-0.025em" transform="translate(32 44)">
+        <tspan x="-6.29" y="0">!</tspan>
+    </text>
+</svg>

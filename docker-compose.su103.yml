@@ -1,0 +1,61 @@
+name: j12hidisplay-dev
+services:
+  j12hidisplay-dev-httpd:
+    image: httpd:2.4.62
+    restart: always
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.j12hidisplay-dev.entrypoints=websecure"
+      - "traefik.http.routers.j12hidisplay-dev.rule=Host(`${DOMAIN}`) || Host(`www.${DOMAIN}`)"
+      - "traefik.http.routers.j12hidisplay-dev.middlewares=allow-only-studiojt@docker"
+      - "traefik.http.services.j12hidisplay-dev.loadbalancer.server.port=80"
+      - "traefik.http.services.j12hidisplay-dev.loadbalancer.server.scheme=h2c"
+      - "traefik.http.middlewares.j12hidisplay-dev.redirectregex.regex=^https?://www.${DOMAIN}/(.*)"
+      - "traefik.http.middlewares.j12hidisplay-dev.redirectregex.replacement=https://${DOMAIN}/$${1}"
+      - "traefik.http.middlewares.j12hidisplay-dev.redirectregex.permanent=true"
+      - "traefik.docker.network=web"
+      - "logging=promtail"
+      - "logging_type=httpd"
+      - "logging_jobname=containerlogs"
+      - "logging_appname=j12hidisplay"
+      - "logging_env=dev"
+      - "logging_site=hidipl202412201051.studio-jt.co.kr"
+    environment:
+      - TZ=Asia/Seoul
+    volumes:
+      - /etc/localtime:/etc/localtime:ro
+      - ./src:/var/www/html
+      - ./docker/httpd/conf/httpd.conf:/usr/local/apache2/conf/httpd.conf
+      - ./docker/httpd/conf/extra/:/usr/local/apache2/conf/extra/
+    networks:
+      - web
+
+  j12hidisplay-dev-php-fpm:
+    image: studiojt/php-hidipl:7.4.33-fpm
+    restart: always
+    labels:
+      - "logging=promtail"
+      - "logging_type=php"
+      - "logging_jobname=containerlogs"
+      - "logging_appname=j12hidisplay"
+      - "logging_env=dev"
+      - "logging_site=hidipl202412201051.studio-jt.co.kr"
+    environment:
+      - TZ=Asia/Seoul
+    expose:
+      - 9000
+    volumes:
+      - /etc/localtime:/etc/localtime:ro
+      - ./src:/var/www/html
+      - ./docker/php/php.ini:/usr/local/etc/php/php.ini
+      - ./docker/php/php-fpm/www.conf:/usr/local/etc/php-fpm.d/www.conf
+    user: ${UID}:${GID}
+    networks:
+      - web
+      - db-global
+
+networks:
+  web:
+    external: true
+  db-global:
+    external: true

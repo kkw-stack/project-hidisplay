@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+    <defs>
+        <style>
+            .cls-2,.cls-3{fill:none;stroke-miterlimit:10;stroke-width:2px}.cls-2{stroke:#c40452}.cls-3{stroke:#111}
+        </style>
+    </defs>
+    <g id="아이콘_02" transform="translate(-754 -3697)">
+        <path id="사각형_441" fill="rgba(255,255,255,0)" d="M0 0H64V64H0z" transform="translate(754 3697)"/>
+        <g id="그룹_14" transform="translate(206 3517.75)">
+            <path id="패스_54" d="M590.265 228.661v-16.7c0-4.51-9.224-7.709-14.133-7.709S562 207.449 562 211.959v16.7" class="cls-2" transform="translate(3.867 4.589)"/>
+            <path id="패스_55" d="M574.424 204.667a6.244 6.244 0 0 0 6.424-6.424v-2.57a6.424 6.424 0 1 0-12.848 0v2.57a6.244 6.244 0 0 0 6.424 6.424z" class="cls-2" transform="translate(5.576 0)"/>
+            <path id="패스_56" d="M585 206.25h1.285c4.463 0 12.848 3.465 12.848 7.709v12.848" class="cls-3" transform="translate(10.867 5.159)"/>
+            <path id="패스_57" d="M588.424 206.667a6.244 6.244 0 0 0 6.424-6.424v-2.57a6.424 6.424 0 1 0-12.848 0v2.57a6.244 6.244 0 0 0 6.424 6.424z" class="cls-3" transform="translate(10.013 0.57)"/>
+            <path id="패스_58" d="M550 226.807v-12.848c0-4.244 8.384-7.709 12.848-7.709h1.285" class="cls-3" transform="translate(0 5.159)"/>
+            <path id="패스_59" d="M560.424 206.667a6.244 6.244 0 0 1-6.424-6.424v-2.57a6.424 6.424 0 1 1 12.848 0v2.57a6.244 6.244 0 0 1-6.424 6.424z" class="cls-3" transform="translate(1.139 0.57)"/>
+        </g>
+    </g>
+</svg>

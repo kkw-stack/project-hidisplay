@@ -1,0 +1,13 @@
+serial*
+src/www/data/*
+!src/www/data/.gitkeep
+src/config.php
+src/www/lib/config.php
+data/*
+deploy/ec2/letsencrypt
+src/www/sitemap*.xml
+deploy/ec2/httpd/conf/extra/vhost.conf
+
+*.tgz
+.env*
+!.env.example

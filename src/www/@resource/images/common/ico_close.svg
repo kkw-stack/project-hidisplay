@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="Icons_Close" width="24" height="24" viewBox="0 0 24 24">
+    <defs>
+        <style>
+            .cls-2{fill:none;stroke:#000;stroke-linecap:round;stroke-linejoin:bevel;stroke-width:1.5px}
+        </style>
+    </defs>
+    <path id="사각형_138" fill="none" d="M0 0H24V24H0z"/>
+    <g id="ic-actions-close-simple">
+        <path id="선_14" d="M12.72 12.72L0 0" class="cls-2" transform="translate(5.64 5.64)"/>
+        <path id="선_15" d="M12.72 0L0 12.72" class="cls-2" transform="translate(5.64 5.64)"/>
+    </g>
+</svg>

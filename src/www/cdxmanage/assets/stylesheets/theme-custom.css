@@ -1,0 +1,55 @@
+/* Add here all your CSS customizations */
+
+.red {
+  color: red;
+}
+.black {
+  color: black;
+}
+.blue {
+  color: blue;
+}
+.green {
+  color: green;
+}
+html.is-mobile section.body {display: none}
+#popup-img{ position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 80%;}
+#popup-img img {width: 100%;}
+html #popup-img {display: none;}
+html.is-mobile #popup-img {display: block}
+
+/* sidebar overflow fix */
+.sidebar-left { width: 165px; }
+.sidebar-left .sidebar-header .sidebar-title,
+html.no-overflowscrolling .nano { width: 100%; }
+.sidebar-left .sidebar-header .sidebar-toggle { right: -5px; }
+
+/* editable */
+.editableform .glyphicon { left: 0; }
+.editableform .glyphicon-ok { left: -1px; }
+.list-editable:hover + .fa-edit { color: #0099e6; }
+.list-editable.editable-click, a.list-editable.editable-click { border-color: #000; color: #000; }
+.list-editable.editable-open i { opacity: 0; visibility: hidden; }
+a.editable-click:hover { border-color: #0099e6; color: #0099e6; }
+.editable-container + .fa-edit { opacity: 0; visibility: hidden; }
+
+/* draggable */
+.list-draggable tr.ui-sortable-helper { display: table; }
+.list-draggable-handle { cursor: -webkit-grabbing; cursor: grabbing; }
+
+/* multi file list */
+.multiple-file-list { padding-left: 0; margin: 4px -10px; max-width: 600px; }
+.multiple-file-list li { display: inline-block; margin: 3px 10px; }
+.multiple-file-list li a { position: relative; padding-right: 14px; color: inherit; text-decoration: none; }
+.multiple-file-list li a:hover { color: #c40452; }
+.multiple-file-list li a > span { display: inline-block; vertical-align: top; max-width: 80px; text-overflow: ellipsis; overflow: hidden; }
+.multiple-file-list li a i.fa-close { position: absolute; top: 50%; right: 0; margin-top: -5px; }
+
+select:disabled { cursor: not-allowed; opacity: 1; background: #eee; border: 1px solid #ccc; }
+.form-control[readonly],
+.form-control:read-only { background: #fff; }
+.form-control:disabled,
+.form-control[dosabled] { background: #eee; }
+
+/* panel heading count */
+.panel-heading-count { margin-bottom: 18px; }

@@ -1,0 +1,27 @@
+# 개발서버 파일 업로드 용량 적용
+SetEnv PHP_VALUE "post_max_size=200M"
+SetEnv PHP_ADMIN_VALUE "post_max_size=200M"
+SetEnv PHP_VALUE "upload_max_filesize=200M"
+
+ErrorDocument 404 /404.php
+
+RewriteEngine On
+
+# /collab/ 경로에 대해 404 응답
+RewriteRule ^collab/$ - [R=404,L]
+
+# RewriteCond %{REQUEST_FILENAME} -f
+RewriteCond %{REQUEST_FILENAME} !index.php
+RewriteCond %{THE_REQUEST} \s/+(.+?)\.php[\s?] [NC]
+RewriteRule ^ /%1 [R=301,NE,L]
+# RewriteRule \.(php?)$ - [NC,R=404,L]
+
+
+# RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+
+# RewriteRule ^index\.php$ - [R=404]
+
+RewriteBase /
+# RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule . /index.php [L]

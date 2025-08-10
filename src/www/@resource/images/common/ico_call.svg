@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80">
+    <g data-name="그룹 465709">
+        <path data-name="사각형 5672" style="fill:#fff" d="M0 0h80v80H0z"/>
+        <g data-name="그룹 465707">
+            <path data-name="패스 2229" d="M326.472 85.621q4.605 5.92 9.745 11.394a3.568 3.568 0 0 0 3.907.865l3.026-1.2a2.566 2.566 0 0 1 2.637.453l8.3 7.268a1.813 1.813 0 0 1 .25 2.46l-2.2 2.779a6.724 6.724 0 0 1-5.944 2.522 6.722 6.722 0 0 1-2.639-.835 61.109 61.109 0 0 1-16.9-14.094l-1.849-2.2A61.092 61.092 0 0 1 313.436 76.2a6.746 6.746 0 0 1-.427-2.736 6.726 6.726 0 0 1 3.391-5.494l3.08-1.75a1.812 1.812 0 0 1 2.393.619l5.927 9.3a2.564 2.564 0 0 1 .05 2.674l-1.646 2.809a3.566 3.566 0 0 0 .262 3.992z" transform="translate(-301.678 -43.572)" style="stroke-miterlimit:10;stroke:#111;fill:none;stroke-width:2px"/>
+            <path data-name="패스 2230" d="M340.125 103.513h8.506l5.072-2.575v2.5l4.994-2.5v2.5l4.994-2.5v2.575" transform="translate(-294.936 -34.889)" style="stroke-linecap:round;stroke-linejoin:round;stroke:#111;fill:none;stroke-width:2px"/>
+            <g data-name="그룹 465706">
+                <path data-name="패스 2231" d="M333.5 57a2.5 2.5 0 0 0-2.5 2.5v22.471a2.5 2.5 0 0 0 2.5 2.5h7.439v6.243l6.3-6.243h16.231a2.5 2.5 0 0 0 2.5-2.5V59.5a2.5 2.5 0 0 0-2.5-2.5z" transform="translate(-297.204 -45.809)" style="stroke-linecap:round;stroke-linejoin:round;stroke:#111;fill:none;stroke-width:2px"/>
+            </g>
+            <path data-name="패스 2232" d="m2000 854.895 3.737 4.193 10.9-11.087" transform="translate(-1955.811 -827.505)" style="stroke:#c40452;stroke-linecap:round;stroke-linejoin:round;fill:none;stroke-width:2px"/>
+        </g>
+    </g>
+</svg>

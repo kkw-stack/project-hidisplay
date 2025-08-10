@@ -1,0 +1,125 @@
+#JT ROBOTS RESET
+User-agent: *
+User-agent : Googlebot
+User-agent : Yeti
+User-agent : Daumoa
+Allow : /
+ 
+#Sitemap archive
+Sitemap: https://wedisplay.solutions/sitemap.xml
+ 
+#Disallowcustom
+Disallow: /collab/member/find_result
+Disallow: /collab/member/customer_mypage
+Disallow: /collab/member/partner_mypage
+Disallow: /collab/member/customer_modify
+Disallow: /collab/member/partner_modify
+Disallow: /collab/member/my_qna_list
+Disallow: /collab/member/partner_otp
+Disallow: /collab/parts/
+
+#Important SEO Bots
+User-agent: ia_archiver
+Disallow: /
+User-agent: Updownerbot
+Disallow: /
+User-agent: MajesticSEO
+Disallow: /
+User-agent: MJ12bot
+Disallow: /
+User-agent: rogerbot
+Disallow: /
+User-agent: SEOkicks
+Disallow: /
+User-agent: BacklinkCrawler
+Disallow: /
+ 
+#Other Bots
+User-agent: SlySearch
+Disallow: /
+User-agent: findlinks
+Disallow: /
+User-agent: SearchmetricsBot
+Disallow: /
+User-agent: Megalodon
+Disallow: /
+User-agent: dotbot
+Disallow: /
+User-agent: grapeshot
+Disallow: /
+User-agent: BUbiNG
+Disallow: /
+User-agent: JamesBOT
+Disallow: /
+User-agent: ltx71 - (http://ltx71.com/)
+Disallow: /
+User-agent: Genieo
+Disallow: /
+User-agent: SeznamBot
+Disallow: /
+User-agent: Plukkie
+Disallow: /
+User-agent: SMTbot
+Disallow: /
+User-agent: Zealbot
+Disallow: /
+User-agent: WebStripper
+Disallow: /
+User-agent: Offline Explorer
+Disallow: /
+User-agent: Teleport
+Disallow: /
+User-agent: TeleportPro
+Disallow: /
+User-agent: WebZIP
+Disallow: /
+User-agent: linko
+Disallow: /
+User-agent: HTTrack
+Disallow: /
+User-agent: Microsoft.URL.Control
+Disallow: /
+User-agent: Xenu
+Disallow: /
+User-agent: larbin
+Disallow: /
+User-agent: libwww
+Disallow: /
+User-agent: ZyBORG
+Disallow: /
+User-agent: Download Ninja
+Disallow: /
+User-agent: rogerbot
+Disallow: /
+User-agent: spbot
+Disallow: /
+User-agent: Sosospider
+Disallow: /
+User-agent: Ezooms
+Disallow: /
+User-agent: Gigabot
+Disallow: /
+User-agent: findlinks
+Disallow: /
+User-agent: SurveyBot
+Disallow: /
+User-agent: SEOENGBot
+Disallow: /
+User-agent: BPImageWalker
+Disallow: /
+User-agent: bdbrandprotect
+Disallow: /
+User-agent: LinkWalker
+Disallow: /
+User-agent: Updownerbot
+Disallow: /
+User-agent: HTTrack
+Disallow: /
+User-agent: AppEngine-Google
+Disallow: /
+User-agent: ImageWalker
+Disallow: /
+User-agent: RealSpider
+Disallow: /
+User-agent: OmniExplorer_Bot
+Disallow: /

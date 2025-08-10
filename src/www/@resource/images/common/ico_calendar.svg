@@ -1,0 +1,9 @@
+<svg data-name="Icons / Calendar" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+    <path data-name="사각형 121" style="fill:none" d="M0 0h24v24H0z"/>
+    <g transform="translate(0 .02)">
+        <path data-name="선 11" transform="translate(2 9.02)" style="stroke:#000;stroke-linecap:round;stroke-linejoin:bevel;stroke-width:1.5px;fill:none" d="M19.91 0H0"/>
+        <path data-name="선 12" transform="translate(6.06 2.96)" style="stroke:#000;stroke-linecap:round;stroke-linejoin:bevel;stroke-width:1.5px;fill:none" d="M0 2.04V0"/>
+        <path data-name="선 13" transform="translate(18.19 2.96)" style="stroke:#000;stroke-linecap:round;stroke-linejoin:bevel;stroke-width:1.5px;fill:none" d="M0 2.04V0"/>
+        <rect data-name="사각형 2" width="20" height="16" rx="2" transform="translate(2 5)" style="stroke:#000;stroke-linecap:round;stroke-linejoin:bevel;stroke-width:1.5px;fill:none"/>
+    </g>
+</svg>

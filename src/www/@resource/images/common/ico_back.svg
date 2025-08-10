@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="Icons_Arrows_ic-arrows-left" width="24" height="24" viewBox="0 0 24 24">
+    <defs>
+        <style>
+            .cls-2{fill:none;stroke:#000;stroke-linecap:round;stroke-linejoin:bevel;stroke-width:1.5px}
+        </style>
+    </defs>
+    <path id="사각형_418" fill="none" d="M0 0H24V24H0z"/>
+    <g id="Vrstva_559" transform="translate(0 0.02)">
+        <path id="선_57" d="M16.14 0L0 0" class="cls-2" transform="translate(3.93 12)"/>
+        <path id="패스_47" d="M8.33 7.22l-4.11 4.11a1 1 0 0 0 0 1.41l4 4" class="cls-2"/>
+    </g>
+</svg>

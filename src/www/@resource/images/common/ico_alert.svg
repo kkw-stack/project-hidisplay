@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="14.94" height="13.16" viewBox="0 0 14.94 13.16">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #c40452;
+        fill-rule: evenodd;
+      }
+    </style>
+  </defs>
+  <path id="error_icon" data-name="error icon" class="cls-1" d="M1423.01,1038.9h14.94l-7.43-13.15Zm8.04-1.88H1430v-2.12h1.05v2.12Zm0-2.98H1430v-3.08h1.05v3.08Z" transform="translate(-1423 -1025.75)"/>
+</svg>

@@ -1,0 +1,52 @@
+:root {
+    --color-base: #111;
+    --color-base-bg: #f8f8f8;
+    --color-base-line: #ddd;
+    --color-dark-bg: #262626;
+    --color-primary: #b263a2;
+    --color-secondary: #666;
+    --font-primary: 'Pretendard', sans-serif;
+    --font-secondary: 'Montserrat', 'Pretendard', sans-serif;
+
+    --border-radius: 6rem;
+
+    --letter-spacing-01: -1rem;
+    --letter-spacing-02: -0.5rem;
+    --letter-spacing-03: -0.2rem;
+
+    --font-size-ko-01: 56rem;
+    --font-size-ko-02: 48rem;
+    --font-size-ko-03: 36rem;
+    --font-size-ko-04: 28rem;
+    --font-size-ko-05: 21rem;
+    --font-size-ko-06: 16rem;
+    --font-size-ko-07: 15rem;
+    --font-size-ko-08: 14rem;
+
+    --font-size-en-01: 56rem;
+    --font-size-en-02: 48rem;
+    --font-size-en-03: 36rem;
+    --font-size-en-04: 28rem;
+    --font-size-en-05: 21rem;
+    --font-size-en-06: 16rem;
+    --font-size-en-07: 15rem;
+    --font-size-en-08: 14rem;
+
+    --font-lineheight-ko-01: 72rem;
+    --font-lineheight-ko-02: 64rem;
+    --font-lineheight-ko-03: 50rem;
+    --font-lineheight-ko-04: 40rem;
+    --font-lineheight-ko-05: 32rem;
+    --font-lineheight-ko-06: 30rem;
+    --font-lineheight-ko-07: 26rem;
+    --font-lineheight-ko-08: 20rem;
+
+    --font-lineheight-en-01: 72rem;
+    --font-lineheight-en-02: 64rem;
+    --font-lineheight-en-03: 50rem;
+    --font-lineheight-en-04: 42rem;
+    --font-lineheight-en-05: 32rem;
+    --font-lineheight-en-06: 30rem;
+    --font-lineheight-en-07: 26rem;
+    --font-lineheight-en-08: 20rem;
+}

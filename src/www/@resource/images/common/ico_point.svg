@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="Icons_Point" width="16" height="16" viewBox="0 0 16 16">
+    <defs>
+        <style>
+            .cls-3{fill:none;stroke:#fff;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.5px}
+        </style>
+    </defs>
+    <path id="사각형_156" fill="none" d="M0 0H16V16H0z"/>
+    <g id="ic-actions-select" transform="translate(1.334 1.333)">
+        <circle id="타원_13" cx="6.667" cy="6.667" r="6.667" fill="#c40452" transform="translate(0 0)"/>
+    </g>
+    <g id="그룹_176" transform="translate(8 5.511)">
+        <path id="선_492" d="M0 3.17L0 0" class="cls-3" transform="translate(0 0)"/>
+        <path id="선_493" d="M0 0L0 0.09" class="cls-3" transform="translate(0 4.91)"/>
+    </g>
+</svg>

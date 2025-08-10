@@ -1,0 +1,41 @@
+<?php
+// // Move To /index.php
+// header("Content-Type: text/html; charset=UTF-8");
+// ini_set('display_errors', 0); // 에러 표시해제
+ini_set('log_errors', 1); // 에러 기록해제
+// date_default_timezone_set('Asia/Seoul');
+// session_start();
+// // 보안설정이나 프레임이 달라도 쿠키가 통하도록 설정
+// header('P3P: CP="ALL CURa ADMa DEVa TAIa OUR BUS IND PHY ONL UNI PUR FIN COM NAV INT DEM CNT STA POL HEA PRE LOC OTC"');
+
+include $_SERVER['DOCUMENT_ROOT'].'/lib/config.php';
+include $_SERVER['DOCUMENT_ROOT'].'/lib/lib.php';
+include $_SERVER['DOCUMENT_ROOT'].'/lib/mailUtil.php';
+
+include $_SERVER['DOCUMENT_ROOT'].'/lib/encryption.php';
+include $_SERVER['DOCUMENT_ROOT'].'/lib/var.php';
+
+$db=db_con($_cfg['dsn']);
+$db->setAttribute(PDO::ATTR_EMULATE_PREPARES, false);
+$db->setAttribute(PDO::ATTR_ERRMODE,PDO::ERRMODE_EXCEPTION);
+$db->exec("set names utf8");
+
+$db2 = db_con($_cfg2['dsn']);
+$db2->setAttribute(PDO::ATTR_EMULATE_PREPARES, false);
+$db2->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+$db2->exec("set names utf8");
+
+// $_cfg2['db_host'] = 'dev-dalkomm-db-cluster.cluster-czpo4ssinwv2.ap-northeast-2.rds.amazonaws.com';//'172.27.0.248'; // 211.253.27.6
+// $_cfg2['db_user'] = 'dalkomm';
+// $_cfg2['db_password'] = 'Dalkomm1!';
+// $_cfg2['db_database'] = 'renew_dalkomm';
+// $_cfg2['dsn']=array("mysql:host=".$_cfg['db_host'].";dbname=".$_cfg['db_database'],$_cfg['db_user'],$_cfg['db_password']);
+
+// $db2=db_con($_cfg2['dsn']);
+// $db2->setAttribute(PDO::ATTR_ERRMODE,PDO::ERRMODE_EXCEPTION);
+
+$enc = new encryption();
+
+foreach ($_REQUEST as $key => $value){
+    ${$key} = $value;
+}

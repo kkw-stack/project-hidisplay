@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="Icons_Add" width="16" height="16" viewBox="0 0 16 16">
+    <defs>
+        <style>
+            .cls-2{fill:none;stroke:#fff;stroke-linecap:round;stroke-linejoin:bevel;stroke-width:1.5px}
+        </style>
+    </defs>
+    <path id="사각형_127" fill="none" d="M0 0H16V16H0z"/>
+    <g id="ic-actions-add-simple" transform="translate(2.667 2.667)">
+        <path id="선_5" d="M10.667 0L0 0" class="cls-2" transform="translate(0 5.333)"/>
+        <path id="선_6" d="M0 10.667L0 0" class="cls-2" transform="translate(5.333)"/>
+    </g>
+</svg>

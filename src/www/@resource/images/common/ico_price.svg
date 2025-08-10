@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="Icons_Money" width="24" height="24" viewBox="0 0 24 24">
+    <defs>
+        <style>
+            .cls-2{fill:none;stroke:#000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.5px}
+        </style>
+    </defs>
+    <path id="사각형_429" fill="none" d="M0 0H24V24H0z"/>
+    <g id="ic-ecommerce-money">
+        <rect id="사각형_50" width="20" height="11.67" class="cls-2" rx="2" transform="translate(2 6.16)"/>
+        <path id="패스_142" d="M6 6.16c0 2.21-1.79 4.49-4 4.49" class="cls-2"/>
+        <path id="패스_143" d="M2 13.27c2.21 0 4 2.36 4 4.57" class="cls-2"/>
+        <path id="패스_144" d="M18 17.84c0-2.21 1.79-4.57 4-4.57" class="cls-2"/>
+        <path id="패스_145" d="M22 10.65c-2.21 0-4-2.28-4-4.49v.49" class="cls-2"/>
+        <circle id="타원_31" cx="2" cy="2" r="2" class="cls-2" transform="translate(10 10)"/>
+    </g>
+</svg>
